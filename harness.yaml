@@ -1,0 +1,74 @@
+version: 1
+
+repo:
+  name: coding_harness
+  default_feature_slug_style: kebab-case
+
+paths:
+  agents: AGENTS.md
+  architecture: ARCHITECTURE.md
+  plans_dashboard: PLANS.md
+  security: SECURITY.md
+  reliability: RELIABILITY.md
+  product_sense: PRODUCT_SENSE.md
+  quality_score: QUALITY_SCORE.md
+  frontend: FRONTEND.md
+  design: DESIGN.md
+  tech_debt: tech-debt-tracker.md
+
+  personas:
+    req: persona-req.md
+    alloc: persona-alloc.md
+    impl: persona-impl.md
+    unit: persona-unit.md
+    integ: persona-integ.md
+    review: persona-review.md
+    valid: persona-valid.md
+    ux: persona-ux.md
+
+  templates:
+    spec: _template.md
+    exec_plan: mnt/user-data/outputs/harness/docs/exec-plans/active/_template.md
+    unit_report: _template-unit-test.md
+    integ_report: _template-integ-test.md
+    validation_report: _template-validation.md
+    ux_review: _template-ux-review.md
+
+artifacts:
+  root: .harness
+  feature_specs_dir: .harness/artifacts/product-specs
+  active_plans_dir: .harness/artifacts/exec-plans/active
+  completed_plans_dir: .harness/artifacts/exec-plans/completed
+  ux_reviews_dir: .harness/artifacts/design-docs
+  evidence_dir: .harness/evidence
+  logs_dir: .harness/logs
+  state_dir: .harness/state
+  feature_state_dir: .harness/state/features
+
+app_outputs:
+  root: app
+  naming_pattern: "{timestamp}-{app-name}"
+  timestamp_format: "%Y%m%d-%H%M"
+  metadata_filename: APP_INFO.json
+  required_files:
+    - README.md
+    - APP_INFO.json
+  preferred_entrypoints:
+    - run.py
+    - start.ps1
+    - start.bat
+
+runtime:
+  language: python
+  package: harness
+  entrypoint: python -m harness
+
+testing:
+  unit_command: null
+  integration_command: null
+
+llm:
+  context_common:
+    - AGENTS.md
+    - SECURITY.md
+    - RELIABILITY.md

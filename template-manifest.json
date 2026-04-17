@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "name": "repository-harness-template",
+  "files": [
+    {
+      "source": "AGENTS.md",
+      "destination": "AGENTS.md",
+      "mode": "copy"
+    },
+    {
+      "source": "ARCHITECTURE.md",
+      "destination": "ARCHITECTURE.md",
+      "mode": "copy"
+    },
+    {
+      "source": "PLANS.md",
+      "destination": "docs/PLANS.md",
+      "mode": "copy"
+    },
+    {
+      "source": "PRODUCT_SENSE.md",
+      "destination": "docs/PRODUCT_SENSE.md",
+      "mode": "copy"
+    },
+    {
+      "source": "QUALITY_SCORE.md",
+      "destination": "docs/QUALITY_SCORE.md",
+      "mode": "copy"
+    },
+    {
+      "source": "RELIABILITY.md",
+      "destination": "docs/RELIABILITY.md",
+      "mode": "copy"
+    },
+    {
+      "source": "SECURITY.md",
+      "destination": "docs/SECURITY.md",
+      "mode": "copy"
+    },
+    {
+      "source": "DESIGN.md",
+      "destination": "docs/DESIGN.md",
+      "mode": "copy"
+    },
+    {
+      "source": "FRONTEND.md",
+      "destination": "docs/FRONTEND.md",
+      "mode": "copy"
+    },
+    {
+      "source": "tech-debt-tracker.md",
+      "destination": "docs/exec-plans/tech-debt-tracker.md",
+      "mode": "copy"
+    },
+    {
+      "source": "persona-req.md",
+      "destination": "docs/references/persona-req.md",
+      "mode": "copy"
+    },
+    {
+      "source": "persona-alloc.md",
+      "destination": "docs/references/persona-alloc.md",
+      "mode": "copy"
+    },
+    {
+      "source": "persona-impl.md",
+      "destination": "docs/references/persona-impl.md",
+      "mode": "copy"
+    },
+    {
+      "source": "persona-unit.md",
+      "destination": "docs/references/persona-unit.md",
+      "mode": "copy"
+    },
+    {
+      "source": "persona-integ.md",
+      "destination": "docs/references/persona-integ.md",
+      "mode": "copy"
+    },
+    {
+      "source": "persona-review.md",
+      "destination": "docs/references/persona-review.md",
+      "mode": "copy"
+    },
+    {
+      "source": "persona-valid.md",
+      "destination": "docs/references/persona-valid.md",
+      "mode": "copy"
+    },
+    {
+      "source": "persona-ux.md",
+      "destination": "docs/references/persona-ux.md",
+      "mode": "copy"
+    },
+    {
+      "source": "_template.md",
+      "destination": "docs/product-specs/_template.md",
+      "mode": "copy"
+    },
+    {
+      "source": "mnt/user-data/outputs/harness/docs/exec-plans/active/_template.md",
+      "destination": "docs/exec-plans/active/_template.md",
+      "mode": "copy"
+    },
+    {
+      "source": "_template-unit-test.md",
+      "destination": "docs/exec-plans/completed/_template-unit-test.md",
+      "mode": "copy"
+    },
+    {
+      "source": "_template-integ-test.md",
+      "destination": "docs/exec-plans/completed/_template-integ-test.md",
+      "mode": "copy"
+    },
+    {
+      "source": "_template-validation.md",
+      "destination": "docs/exec-plans/completed/_template-validation.md",
+      "mode": "copy"
+    },
+    {
+      "source": "_template-ux-review.md",
+      "destination": "docs/design-docs/_template-ux-review.md",
+      "mode": "copy"
+    },
+    {
+      "source": ".harness/README.md",
+      "destination": ".harness/README.md",
+      "mode": "copy"
+    },
+    {
+      "source": ".harness/artifacts/product-specs/.gitkeep",
+      "destination": ".harness/artifacts/product-specs/.gitkeep",
+      "mode": "copy"
+    },
+    {
+      "source": ".harness/artifacts/exec-plans/active/.gitkeep",
+      "destination": ".harness/artifacts/exec-plans/active/.gitkeep",
+      "mode": "copy"
+    },
+    {
+      "source": ".harness/artifacts/exec-plans/completed/.gitkeep",
+      "destination": ".harness/artifacts/exec-plans/completed/.gitkeep",
+      "mode": "copy"
+    },
+    {
+      "source": ".harness/artifacts/design-docs/.gitkeep",
+      "destination": ".harness/artifacts/design-docs/.gitkeep",
+      "mode": "copy"
+    },
+    {
+      "source": ".harness/evidence/.gitkeep",
+      "destination": ".harness/evidence/.gitkeep",
+      "mode": "copy"
+    },
+    {
+      "source": ".harness/logs/.gitkeep",
+      "destination": ".harness/logs/.gitkeep",
+      "mode": "copy"
+    },
+    {
+      "source": ".harness/state/features/.gitkeep",
+      "destination": ".harness/state/features/.gitkeep",
+      "mode": "copy"
+    },
+    {
+      "source": "templates/harness.yaml.template",
+      "destination": "harness.yaml",
+      "mode": "template"
+    },
+    {
+      "source": "templates/product-specs-index.md.template",
+      "destination": "docs/product-specs/index.md",
+      "mode": "template"
+    },
+    {
+      "source": "templates/db-schema.md.template",
+      "destination": "docs/generated/db-schema.md",
+      "mode": "template"
+    },
+    {
+      "source": "templates/app-outputs-readme.md.template",
+      "destination": "app/README.md",
+      "mode": "template"
+    }
+  ]
+}
